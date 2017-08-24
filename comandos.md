@@ -12,3 +12,24 @@
 
 #### d. Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres <emp>main</emp>.
 <pre>grep "main" *.java</pre>
+
+<br>
+
+   </br>
+<br>
+
+   </br>
+
+# Atividade supervisionada 23/08/2017 
+
+#### (i) qual a função do comando history?
+<pre>Apresenta o histórico de operações realizadas no terminal</pre>
+
+#### (ii) qual o utilitário empregado para exibir a documentação de determinado comando?
+<pre> "comando" --help</pre>
+
+#### (iii) qual a função do utilitário ou comando rsync?
+<pre>Utiliza-se para transferência de arquivos e diretórios.</pre>
+
+#### (iv) qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?
+<pre>tail -f "nome do arquivo"</pre>
