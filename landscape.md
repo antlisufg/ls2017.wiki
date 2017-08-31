@@ -23,7 +23,8 @@
     Configure segredos. Acesse logs em tempo real.
 
  3. Bitbucket:
-    Serviço de hospedagem de projeto e controle de versões distribuídos similar ao github.  
+    Serviço de hospedagem de projeto e controle de versões distribuídos similar 
+    ao github.  
 
  4. Sonatype:
 
