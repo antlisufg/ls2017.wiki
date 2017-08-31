@@ -30,11 +30,11 @@
 
  6. Mesos:
 
- 7. SkyDNS:
+ 7. Datera:
 
  8. Avro:
 
- 9. Diamanti:
+ 9. Nagios:
 
  10. Contiv:
 
@@ -56,4 +56,40 @@
 2. Orchestration & Management
    2.1. Scheduling & Orchestration
         2.1.1. Mesos
+   2.2. Coordination & Service Discovery
+        2.2.1. Consul
+   2.3. Service Management
+        2.3.1. Hystrix
+3. Runtime
+   3.1. Cloud-Native Storage
+        3.1.1. Datera
+   3.2. Container Runtime
+        3.2.1. cri-o
+   3.3. Cloud-Native Network
+        3.3.1. Romana
+4. Provisioning
+   4.1. Bare Metal
+        4.1.1.Maas
+   4.2. Infr. Automation
+        4.2.1. Infrakit
+   4.3. Host Management/Tooling
+        4.3.1. Chef
+   4.4. CI/CD
+        4.4.1. Travis 
+   4.5. CI/CD Security
+        4.5.1. Vault
+5. Public Cloud
+   5.1. Amazon webservices
+6. Platforms
+   6.1. Paas/Container Service
+        6.1.1. Ubuntu
+   6.2. Serverless/Event-based
+        6.2.1. AWS Lambda
+7. Observability & Analysis
+   7.1. Monitoring
+        7.1.1. Nagios
+   7.2. Logging
+        7.2.1. Sumologic
+   7.3. Tracing
+        7.3.1. Appdash
 </pre>
