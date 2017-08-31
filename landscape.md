@@ -15,7 +15,7 @@
  1. Redis:
     Biblioteca de estrutura de dados, utiliza-se como banco de dados, cache 
     e corretor de mensagens. "[...] suporta estruturas de dados como cordas, 
-    hashes, listas, conjuntos, conjuntos classificados com consultas de alcance, 
+    hashes, listas, conjuntos, conjuntos classificados com consultas de alcance,
     bitmaps, hiperloglogs e índices geoespaciais com consultas de raio."
 
  2. Webtask:
