@@ -34,6 +34,8 @@
  6. Mesos:
 
  7. Datera:
+    Armazenamento e gerenciamento de dados em nuvem tornando a infraestrutura
+    invisível.
 
  8. Avro:
     Sistema de serialização de chamadas e dados de procedimento remoto 
