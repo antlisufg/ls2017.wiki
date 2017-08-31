@@ -13,13 +13,14 @@
 **(c) selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos;**
 <pre>
  1. Redis:
-    Biblioteca de estrutura de dados, utiliza-se como banco de dados, cache e corretor de mensagens. "[...] 
-    suporta estruturas de dados como cordas, hashes, listas, conjuntos, conjuntos classificados com consultas 
-    de alcance, bitmaps, hiperloglogs e índices geoespaciais com consultas de raio."
+    Biblioteca de estrutura de dados, utiliza-se como banco de dados, cache 
+    e corretor de mensagens. "[...] suporta estruturas de dados como cordas, 
+    hashes, listas, conjuntos, conjuntos classificados com consultas de alcance, 
+    bitmaps, hiperloglogs e índices geoespaciais com consultas de raio."
 
  2. Webtask:
-    Criar pontos de extremidade HTTP com Node.js. Teste com corredor integrado. Configure segredos. Acesse 
-    logs em tempo real.
+    Criar pontos de extremidade HTTP com Node.js. Teste com corredor integrado. 
+    Configure segredos. Acesse logs em tempo real.
 
  3. Bitbucket:
     Serviço de hospedagem de projeto e controle de versões distribuídos similar ao github.  
