@@ -27,11 +27,11 @@
     Serviço de hospedagem de projeto e controle de versões distribuídos 
     similar ao github.  
 
- 4. Sonatype:
+ 4. 
 
- 5. open api initiative:
+ 5. 
 
- 6. Mesos:
+ 6. 
 
  7. Datera:
     Armazenamento e gerenciamento de dados em nuvem tornando a infraestrutura
