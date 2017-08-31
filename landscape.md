@@ -36,6 +36,13 @@
  7. Datera:
 
  8. Avro:
+    Sistema de serialização de chamadas e dados de procedimento remoto 
+    desenvolvido no projeto Hadoop do Apache. Usa o JSON para definir 
+    tipos de dados e protocolos , e serializa dados em um formato binário
+    compacto. Seu principal uso é o Apache Hadoop , onde pode fornecer 
+    um formato de serialização para dados persistentes e um formato de 
+    fio para comunicação entre nós Hadoop e de programas de clientes para 
+    os serviços Hadoop.
 
  9. Nagios:
     Aplicação de monitoramento de rede de código aberto distribuída sob a 
