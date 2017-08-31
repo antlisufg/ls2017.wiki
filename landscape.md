@@ -40,7 +40,9 @@
  9. Nagios:
 
  10. Contiv:
-
+     Contiv unifica recipientes, máquinas virtuais e metal nu com um 
+     único tecido de rede, permitindo que as redes de contêineres sejam 
+     endereçáveis ​​a partir de VM e redes de metal nu.
 </pre>
 
 **(d) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante; (e) para cada um dos tópicos “maiores” (identificados no item acima), acrescente as subdivisões, quando houver, por exemplo, para o tópico “maior” Runtime, acrescente a subdivisão “Cloud-Native Storage”, “Container Runtime” e “Cloud-Native Network”; (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);**
