@@ -38,6 +38,9 @@
  8. Avro:
 
  9. Nagios:
+    Aplicação de monitoramento de rede de código aberto distribuída sob a 
+    licença GPL. Ele pode monitorar tanto hosts quanto serviços, alertando 
+    quando ocorrerem problemas e também quando os problemas são resolvidos.
 
  10. Contiv:
      Contiv unifica recipientes, máquinas virtuais e metal nu com um 
