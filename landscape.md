@@ -27,11 +27,19 @@
     Serviço de hospedagem de projeto e controle de versões distribuídos 
     similar ao github.  
 
- 4. 
+ 4. DataDog:
+    Serviço de monitoramento para aplicativos em escala de nuvem, que 
+    reúne dados de servidores, bancos de dados, ferramentas e serviços 
+    para apresentar uma visão unificada de uma pilha inteira.
 
- 5. 
+ 5. JHipster:
+    Plataforma de desenvolvimento para gerar, desenvolver e implantar 
+    aplicações Web Spring Boot + Angular e microserviços Spring.
 
- 6. 
+ 6. Nagios:
+    Aplicação de monitoramento de rede de código aberto distribuída sob a 
+    licença GPL. Ele pode monitorar tanto hosts quanto serviços, alertando 
+    quando ocorrerem problemas e também quando os problemas são resolvidos.
 
  7. Datera:
     Armazenamento e gerenciamento de dados em nuvem tornando a infraestrutura
@@ -46,10 +54,9 @@
     fio para comunicação entre nós Hadoop e de programas de clientes para 
     os serviços Hadoop.
 
- 9. Nagios:
-    Aplicação de monitoramento de rede de código aberto distribuída sob a 
-    licença GPL. Ele pode monitorar tanto hosts quanto serviços, alertando 
-    quando ocorrerem problemas e também quando os problemas são resolvidos.
+ 9. Amazon Kinesis:
+    Serviço que  permite criar aplicações personalizadas que processam ou 
+    analisam dados de streaming para necessidades específicas.
 
  10. Contiv:
      Contiv unifica recipientes, máquinas virtuais e metal nu com um 
