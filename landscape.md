@@ -117,3 +117,13 @@
    7.3. Tracing
         7.3.1. Appdash
 </pre>
+
+
+<br>
+
+</br>
+
+# Atividade supervisionada 30/08/2017
+
+**A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura.**  
+É muito legal conhecer diversas tecnologias, pois assim que se depara com um problema você não fica limitado a uma pequena fonte de tecnologias para propor a sua solução, com o conhecimento de diversas tecnologias você consegue propor a melhor solução para determinado problema, alem de conseguir propor uma solução que atenda a especificações e restrições do projeto como por exemplo velocidade, com ferramenta open source, entre outros.
