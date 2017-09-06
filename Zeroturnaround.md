@@ -15,6 +15,21 @@ inicialização mais rápida e um menor consumo de recursos, além de permitir
 que as aplicações desenvolvidas possam ser executadas em diversos ambientes, 
 como em desktop (Linux, Windows, MacOS) e em Cloud.
 
+Apache Spark - é um mecanismo rápido e geral para o processamento de dados em
+grande escala. Possui uma variedades de bibliotecas entre elas  SQL e 
+DataFrames, MLlib para aprendizagem de máquinas, GraphX e Spark Streaming. As
+bibliotecas podem se combinadas de forma transparente no mesmo aplicativo. 
+Suporta as linguagens Java, Scala, Python, R. É indicado para o processamento
+de um conjunto grande de dados.
+
+Jenkins - servidor que automatizar a parte não humana de um processo de 
+desenvolvimento de software, com a integração continua e facilitando aspectos
+técnicos de entrega continua. Dá suporte a ferramentas de controle de versão,
+possui mecanismo de controle de acesso e proteção contra ameaças externas.
+É indicado principalmente para organização que deseja automatizar alguns
+processo e implementar a integração continua, o Jenkins possui diversos Plugins
+com o qual permite personalizar de acordo com o processo da organização.
+
 </pre>
 
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**
