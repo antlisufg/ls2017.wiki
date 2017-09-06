@@ -21,7 +21,7 @@
      - [Landscape Parte II](https://github.com/antlisufg/ls2017/wiki/landscape#atividade-supervisionada-30082017)
 
 * Atividade supervisionada 06/09/2017
-     - [Zeroturnaround Parte II](https://github.com/antlisufg/ls2017/wiki/Zeroturnaround#aula-5-06092017-e-atividade-supervisionada-06092017)
+     - [Zeroturnaround Parte II](https://github.com/antlisufg/ls2017/wiki/Zeroturnaround#aula-6-06092017-e-atividade-supervisionada-06092017)
      
 ---     
 
@@ -37,4 +37,4 @@
      - [Landscape](https://github.com/antlisufg/ls2017/wiki/landscape#aula-5-30082017)
 
 * Aula 6: 06/09/2017
-     - [Zeroturnaround](https://github.com/antlisufg/ls2017/wiki/Zeroturnaround#aula-5-06092017-e-atividade-supervisionada-06092017)
+     - [Zeroturnaround](https://github.com/antlisufg/ls2017/wiki/Zeroturnaround#aula-6-06092017-e-atividade-supervisionada-06092017)
