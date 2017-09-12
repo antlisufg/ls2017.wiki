@@ -170,7 +170,8 @@ web passa a ser consumida por outros meios como o mobile, visto essa necessidade
 verificar que algumas das tecnologias descritas acimas podem facilmente atender esses 
 requisitos, outro fator é a questão de royalties, onde é claramente visível a tendencia
 em migrar para ferramentas open-source visto que as mesmas atendem por completo a maioria
-das demandas de desenvolvimento de uma solução. Acredito que o fator de equipes que geralmente
-não trabalham em um mesmo local e/ou ambientes diferentes aumentar muito mais a necessidade
-de ferramentas para automação, integração continua, controle de versão, entre outras. 
+das demandas de desenvolvimento de uma solução. Acredito que o fator de equipes que 
+geralmente não trabalham em um mesmo local e/ou ambientes diferentes aumentar muito mais 
+a necessidade de ferramentas para automação, integração continua, controle de versão, 
+entre outras. 
 </pre>
