@@ -95,13 +95,34 @@ diferentes tecnologias de armazenamento de dados. O mesmo tem como
 característica maior manutenibilidade e mais otimização na utilização 
 dos recursos computacionais. 
 
-InteleJ IDEA - 
+InteleJ IDEA - ambiente de desenvolvimento integrado Java (IDE) para o 
+desenvolvimento de software de computador. O IDE fornece integração com 
+ferramentas de compilação / embalagem como grunt , bower, gradle e SBT. 
+Ele suporta sistemas de controle de versão como GIT , Mercurial , Perforce e 
+SVN . Bancos de dados como o Microsoft SQL Server , ORACLE , PostgreSQL e MySQL.
 
-Terraform - 
+Terraform - infra - estrutura como software de código pela HashiCorp . 
+Permite aos usuários definir uma infra-estrutura de datacenter em um idioma de 
+configuração de alto nível, a partir do qual ele pode criar um plano de execução 
+para construir a infra-estrutura em um provedor de serviços como o AWS .
 
-Subversion - 
+Subversion - sistema de controle de versão desenhado especificamente para ser um 
+substituto moderno do CVS, que se considera ter algumas limitações. Subversion 
+gerencia arquivos e diretórios, e as mudanças feitas para eles, ao longo do tempo. 
+Isso permite que você recupere versões mais antigas de seus dados ou examine o 
+histórico de como seus dados mudaram. A este respeito, muitas pessoas pensam em um 
+sistema de controle de versão como uma espécie de "máquina do tempo
 
-Vaadin - 
+Vaadin -  framework de código aberto para desenvolvimento de aplicações Web (RIA). 
+Diferentemente de bibliotecas JavaScript e plugins para navegadores, Vaadin atua 
+como uma arquitetura do lado do servidor, isto é, a maioria de sua lógica é executada 
+no servidor. A tecnologia AJAX é utilizada no lado do cliente para assegurar uma 
+experiência rica e interativa. No lado do cliente, Vaadin foi feito sobre e pode ser 
+estendido com o GWT (Google Web Toolkit). Possibilidade de usar Java (utilizando a Java EE) 
+como a única linguagem de programação para criar conteúdo web. O framework incorpora 
+programação orientada a eventos e widgets, o que possibilita um modelo de programação 
+similar à programação para GUI desktop, em contraste com o desenvolvimento web normalmente 
+realizado com HTML e Javascript.
 
 Maven - 
 
