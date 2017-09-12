@@ -57,6 +57,62 @@ de variáveis, métodos, threads e JVMs que levaram a erros. É indicado
 para desenvolvimento por uma equipe razoavelmente grande e/ou trabalha
 com homeOffice, entre outros.
 
+TravisCI - é um serviço de integração contínua distribuído hospedado 
+para construir e testar projetos de software hospedados no GitHub. 
+Ele pode ser configurado para executar os testes em uma variedade de 
+máquinas diferentes, com diferentes softwares instalados.
+
+Weka - agregar algoritmos provenientes de diferentes abordagens/
+paradigmas na sub-área da inteligência artificial dedicada ao 
+estudo de aprendizagem de máquina. É muito utilizada para aprender 
+os conceitos básicos de mineração de dados. É um software com 
+interface gráfica que permite conduzir processos de mineração de 
+dados de forma simples, realizando a avaliação dos resultados 
+obtidos e a comparação de algoritmos.
+
+Groovy - uma linguagem de programação orientada a objetos desenvolvida 
+para a plataforma Java e possui características de Python, Ruby e 
+Smalltalk. Também fornece várias simplificações comparadas ao padrão 
+da linguagem Java, além de recursos avançados como closures, properties, 
+regex e suporte nativo a listas e mapas.
+
+Go -  linguagem de programação criada pela Google e lançada em código 
+livre, possui sintaxe semelhante a C; uma variação é a declaração de 
+tipos, a ausência de parênteses em volta das estruturas for e if. 
+Possui coletor de lixo. Seu modelo de concorrência é baseado no CSP 
+de Tony Hoare, além de possuir características do cálculo pi, como 
+passagem por canal.
+
+Microserviços -  O estilo de arquitetura que aborda o desenvolvimento 
+de um aplicativo único como uma suite de pequenos serviços, cada um 
+executando seu próprio processo e se comunicando através de mecanismos 
+leves, muitas vezes em uma API com recursos HTTP. Esses serviços são 
+construídos em torno de capacidades de negócios e funcionam através de 
+mecanismos de deploy independentes totalmente automatizados. Há o 
+mínimo possível de gerenciamento centralizado desses serviços, que podem 
+ser escritos em diferentes linguagens de programação e utilizam 
+diferentes tecnologias de armazenamento de dados. O mesmo tem como 
+característica maior manutenibilidade e mais otimização na utilização 
+dos recursos computacionais. 
+
+InteleJ IDEA - 
+
+Terraform - 
+
+Subversion - 
+
+Vaadin - 
+
+Maven - 
+
+Git - 
+
+Kotlin - 
+
+Tomcat - 
+
+Spring MVC - 
+
 </pre>
 
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**
