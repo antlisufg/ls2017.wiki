@@ -118,11 +118,11 @@ Diferentemente de bibliotecas JavaScript e plugins para navegadores, Vaadin atua
 como uma arquitetura do lado do servidor, isto é, a maioria de sua lógica é executada 
 no servidor. A tecnologia AJAX é utilizada no lado do cliente para assegurar uma 
 experiência rica e interativa. No lado do cliente, Vaadin foi feito sobre e pode ser 
-estendido com o GWT (Google Web Toolkit). Possibilidade de usar Java (utilizando a Java EE) 
-como a única linguagem de programação para criar conteúdo web. O framework incorpora 
-programação orientada a eventos e widgets, o que possibilita um modelo de programação 
-similar à programação para GUI desktop, em contraste com o desenvolvimento web normalmente 
-realizado com HTML e Javascript.
+estendido com o GWT (Google Web Toolkit). Possibilidade de usar Java 
+(utilizando a Java EE) como a única linguagem de programação para criar conteúdo web.
+O framework incorpora programação orientada a eventos e widgets, o que possibilita 
+um modelo de programação similar à programação para GUI desktop, em contraste com 
+o desenvolvimento web normalmente realizado com HTML e Javascript.
 
 Maven - 
 
