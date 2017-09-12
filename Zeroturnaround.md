@@ -1,7 +1,7 @@
 # Aula 6: 06/09/2017 e Atividade supervisionada 06/09/2017
 
 **(a) quantas tecnologias são referenciadas nos dois documentos;**  
-<pre>48</pre>
+<pre>84</pre>
 
 **(b) ambiente-se com as tecnologias citadas (o que fazem? qual a finalidade? quando é sugerido o uso delas? escreva um parágrafo para responder essas questões para pelo menos 20 tecnologias);**  
 
@@ -124,15 +124,41 @@ O framework incorpora programação orientada a eventos e widgets, o que possibi
 um modelo de programação similar à programação para GUI desktop, em contraste com 
 o desenvolvimento web normalmente realizado com HTML e Javascript.
 
-Maven - 
+Maven -  ferramenta de automação de compilação utilizada primariamente em projetos 
+Java. Ela é similar à ferramenta Ant, mas é baseada em conceitos e trabalhos 
+diferentes em um modo diferente. Também é utilizada para construir e gerenciar 
+projetos escritos em C#, Ruby, Scala e outras linguagens. Utiliza um arquivo XML 
+(POM) para descrever o projeto de software sendo construído, suas dependências sobre 
+módulos e componentes externos, a ordem de compilação, diretórios e plug-ins 
+necessários. Ele vem com objetivos pré-definidos para realizar certas tarefas bem 
+definidas como compilação de código e seu empacotamento.
 
-Git - 
+Git - sistema de controle de versão projetado para lidar com tudo, desde projetos 
+pequenos a muito grandes com velocidade e eficiência. Cada diretório de trabalho do
+git é um repositório com um histórico completo e habilidade total de acompanhamento
+das revisões, não dependente de acesso a uma rede ou a um servidor central. 
+Através de seus ramos o git permite linhas de desenvolvimento independentes que 
+podem ser fundidas quando necessário.
 
-Kotlin - 
+Kotlin -  Linguagem de programação que compila para a Máquina virtual Java e que 
+também pode ser traduzida para JavaScript e compilada para código nativo possui 
+sintaxe diferida da de Java, Kotlin é projetada para ter uma interoperabilidade 
+total com codigo Java.
 
-Tomcat - 
+Tomcat -  servidor web Java Tomcat implementa, dentre outras de menor relevância, 
+as tecnologias Java Servlet e JavaServer Pages (JSP) e não é um container Enterprise 
+JavaBeans, cobre parte da especificação Java EE com tecnologias como servlet e JSP, 
+e tecnologias de apoio relacionadas como Realms e segurança, JNDI Resources e JDBC 
+DataSources. Ele tem a capacidade de atuar também como servidor web, ou pode funcionar 
+integrado a um servidor web dedicado como o Apache ou o IIS. Como servidor web, 
+ele provê um servidor web HTTP puramente em Java.
 
-Spring MVC - 
+Spring MVC -  framework, para Java, que implementa um grande número de funções, como 
+injeção de dependência, persistência de dados e ajuda no desenvolvimento de aplicações 
+web. Com ele nós conseguimos construir aplicações web robustas e flexíveis. Ele já tem 
+todas as funcionalidades que precisamos para atender as requisições HTTP, delegar 
+responsabilidades de processamento de dados para outros componentes e preparar a 
+resposta que precisa ser dada. É uma excelente implementação do padrão MVC .
 
 </pre>
 
