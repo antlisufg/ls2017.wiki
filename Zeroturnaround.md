@@ -163,3 +163,14 @@ resposta que precisa ser dada. É uma excelente implementação do padrão MVC .
 </pre>
 
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**
+<pre>Entendo o contexto atual onde o consumo de serviços/software tem aumentado de forma
+inesperado é muito importante conhecer e trabalhar com novas tecnologias para atender a 
+demanda, os aplicativos tem ser tornado mutantes onde aplicações que antes era nativa da 
+web passa a ser consumida por outros meios como o mobile, visto essa necessidade pode-se
+verificar que algumas das tecnologias descritas acimas podem facilmente atender esses 
+requisitos, outro fator é a questão de royalties, onde é claramente visível a tendencia
+em migrar para ferramentas open-source visto que as mesmas atendem por completo a maioria
+das demandas de desenvolvimento de uma solução. Acredito que o fator de equipes que geralmente
+não trabalham em um mesmo local e/ou ambientes diferentes aumentar muito mais a necessidade
+de ferramentas para automação, integração continua, controle de versão, entre outras. 
+</pre>
