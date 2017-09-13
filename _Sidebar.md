@@ -22,6 +22,9 @@
 
 * Atividade supervisionada 06/09/2017
      - [Zeroturnaround Parte II](https://github.com/antlisufg/ls2017/wiki/Zeroturnaround#aula-6-06092017-e-atividade-supervisionada-06092017)
+
+* Atividade supervisionada 13/09/2017
+     - [ThoughtWorks Parte II](https://github.com/antlisufg/ls2017/wiki/ThoughtWorks#aula-7-13092017-e-atividade-supervisionada-13092017)
      
 ---     
 
@@ -38,3 +41,6 @@
 
 * Aula 6: 06/09/2017
      - [Zeroturnaround](https://github.com/antlisufg/ls2017/wiki/Zeroturnaround#aula-6-06092017-e-atividade-supervisionada-06092017)
+
+* Aula 7: 13/09/2017
+     - [ThoughtWorks](https://github.com/antlisufg/ls2017/wiki/ThoughtWorks#aula-7-13092017-e-atividade-supervisionada-13092017)
