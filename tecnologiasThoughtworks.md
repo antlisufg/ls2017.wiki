@@ -2,7 +2,8 @@
 
 **Tecnologias que restaram na lista de tecnologias ainda desconhecidas (ou “obscuras”) e um parágrafo, pelo menos, para cada uma delas.**
 
->**6. Registros de decisão de arquitetura leve** 
+>**[Registros de decisão de arquitetura leve](http://thinkrelevance.com/blog/2011/11/15/documenting-architecture-decisions)**  
+>_É uma técnica de registro onde apenas as informações relevantes são documentadas, isso facilita para o consumo do mesmo visto que documentos mais enxutos são mais fáceis de serem consumidas pelo usuário, assim como para mante-lo, ou seja ,atualização constante. Com a adoção dessa técnica a organização além de documentar apenas o que é importante, ou seja, não gerar um monte de documentos aleatórios e desatualizados com infinitas páginas  que provavelmente nunca será consumido, também terá uma base de conhecimento enxuta que a guiará no processo de tomada de decisões futuras._
 
 >**7. Aplicações Web progressivas**
 
