@@ -26,17 +26,37 @@
 
 ---
 
->**13. Privacidade diferencial** 
+>**[Privacidade diferencial](https://motherboard.vice.com/pt_br/article/nz3avw/o-que-e-privacidade-diferencial)**   
+>_Trata-se da inclusão de ruídos em um conjunto de dados relacionados a ponto de mascara a identificação pessoal dos indivíduos atrelado a um banco de dados, ou seja ,ao consultar as informações de um indivíduo especifico com a aplicação de um mecanismo gerador de ruídos iria retorna um resultado com perturbações suficientes para esconder este indivíduo. Resumindo o conceito de “privacidade diferencial”, uma série de regras às quais os seus sistemas de coleta de dados seguiriam para respeitar a privacidade dos usuários._   
 
->**14. Micro front ends** 
+---
 
->**18. Uma única instância (Integração Continua) CI para todas as equipes**
+>**[Micro front ends](https://blog.wgbn.com.br/micro-frontends-20db1ba5fa1e)**   
+>_É a divisão de frontend em módulos menores que podem agir de forma independente, com essa divisão é possível a existência módulos mais antigos construídos por exemplo em JQuery, combinado com módulos mais recentes construídos em Vue, essa técnica também permite a construção de um aplicativo e/ou sites de grande escala modernos com várias equipes independentes._
 
->**25. Módulos de segurança do Linux** 
+---  
 
->**26. Apache Mesos** 
+>**[Uma única instância (Integração Continua) IC para todas as equipes](http://www.devmedia.com.br/integracao-continua-uma-introducao-ao-assunto/28002)**  
+>_A IC como ferramenta automatizada traz diversos benefícios como reduzir riscos, pois como o sistema é integrado continuamente e rapidamente, os erros também são detectados na mesma velocidade ,ou seja, o objetivo principal de utilizar a integração contínua é verificar se as alterações ou novas funcionalidades não criaram novos defeitos no projeto já existente._  
 
->**28. AWS Device Farm** 
+---
+
+>**[Módulos de segurança do Linux](https://www.ibm.com/developerworks/br/library/l-selinux/index.html)**  
+>**[Link 2](https://www.kernel.org/doc/Documentation/security/LSM.txt)**  
+>_A estrutura do Módulo de Segurança do Linux (LSM) fornece um mecanismo para várias verificações de segurança para serem enganchadas por novas extensões de kernel.O GNU/Linux é bastante seguro, mas também bastante dinâmico: podem aparecer alterações que furem o sistema operacional, e estes podem ser explorados. Sistemas baseados em UNIX® utilizam uma forma de Discretionary Access Control (DAC). Esse método restringe o acesso a objetos baseados normalmente nos grupos aos quais pertencem. O LSM utiliza o princípio do privilégio mínimo: programas podem fazer o que precisam para executar suas tarefas, e nada além disso. O LSM fornece uma estrutura polivalente em termos de segurança, que permite aos modelos de segurança serem implementados como módulos de kernel carregáveis._  
+
+---
+
+>**[Apache Mesos](http://mesos.apache.org/)**   
+>**[Link 2](https://opensource.com/business/14/9/open-source-datacenter-computing-apache-mesos)**  
+>_Apache mesos é construído usando os mesmos princípios que o kernel Linux, desenvolvido para gerenciar clusters de computadores. O Mesos usa Cgroups Linux para fornecer isolamento para CPU , memória , E / S e sistema de arquivos ,ou seja ,oferece isolamento e compartilhamento de recursos eficientes em aplicativos ou frameworks distribuídos. A Mesos apresenta um mecanismo de programação de dois níveis distribuído chamado ofertas de recursos. Mesos decide quantos recursos oferecer para cada quadro, enquanto os quadros decidem quais os recursos a serem aceitos e quais os cálculos para executá-los. A entrega de aplicativos com o Docker no Mesos promete uma plataforma verdadeiramente elástica, eficiente e consistente para oferecer uma variedade de aplicativos nas instalações ou na nuvem._   
+
+---
+
+>**[AWS Device Farm](http://docs.aws.amazon.com/devicefarm/latest/developerguide/welcome.html)**   
+>_Serviço de testes de aplicativos que permite testar e interagir com aplicativos Android e iOS e aplicações web em vários dispositivos ao mesmo tempo, ou reproduzindo problemas em um dispositivo em tempo real. O Device Farm permite que você carregue seus próprios testes ou use testes de compatibilidade internos e sem script. Como o teste é executado automaticamente em paralelo, os testes em vários dispositivos começam em minutos. Um relatório de teste contendo resultados de alto nível, logs de baixo nível, screenshots de pixel a pixel e dados de desempenho são atualizados à medida que os testes são concluídos._   
+
+---
 
 >**30. OpenTracing** 
 
