@@ -57,29 +57,3 @@
 >_Serviço de testes de aplicativos que permite testar e interagir com aplicativos Android e iOS e aplicações web em vários dispositivos ao mesmo tempo, ou reproduzindo problemas em um dispositivo em tempo real. O Device Farm permite que você carregue seus próprios testes ou use testes de compatibilidade internos e sem script. Como o teste é executado automaticamente em paralelo, os testes em vários dispositivos começam em minutos. Um relatório de teste contendo resultados de alto nível, logs de baixo nível, screenshots de pixel a pixel e dados de desempenho são atualizados à medida que os testes são concluídos._   
 
 ---
-
->**30. OpenTracing** 
-
->**33. Gateway API Amazon** 
-
->**38. Electron** 
-
->**42. Kafka Streams** 
-
->**43. Keycloak** 
-
->**45. Mosquitto** 
-
->**47. OpenVR** 
-
->**62. Scikit-learn** 
-
->**64. Talisman** 
-
->**67. Android-x86** 
-
->**70. Clojure.spec** 
-
->**73. Spacemacs** 
-
->**93. ECMAScript 2017**
