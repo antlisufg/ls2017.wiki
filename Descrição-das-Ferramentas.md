@@ -37,3 +37,5 @@ O SpotBugs (sucessor do FindBugs) é um programa que usa análise estática para
 [Para verificar a lista de erros padrão relatados pelo SpotBugs, clique aqui.](https://spotbugs.readthedocs.io/en/latest/bugDescriptions.html)
 
 # Security Bugs
+Realiza auditorias de segurança de aplicativos da Web Java.
+[Para verificar as suas funcionalidades, clique aqui](http://find-sec-bugs.github.io/bugs.htm)
