@@ -53,6 +53,6 @@
 
 * Aula 9: 27/09/2017
      - [Descrição das Ferramentas](https://github.com/antlisufg/ls2017/wiki/Descri%C3%A7%C3%A3o-das-Ferramentas)
-     - [Analise Estática]()
+     - [Analise Estática](https://github.com/antlisufg/ls2017/wiki/analise-estatica)
 
 
