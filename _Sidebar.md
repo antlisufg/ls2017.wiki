@@ -50,3 +50,9 @@
 
 * Aula 8: 20/09/2017
      - [Tecnologias ThoughtWorks](https://github.com/antlisufg/ls2017/wiki/tecnologiasThoughtworks)
+
+* Aula 9: 27/09/2017
+     - [Descrição das Ferramentas](https://github.com/antlisufg/ls2017/wiki/Descri%C3%A7%C3%A3o-das-Ferramentas)
+     - [Analise Estática]()
+
+
