@@ -28,6 +28,10 @@
 
 * Atividade supervisionada 20/09/2017
      - [Tecnologias ThoughtWorks Parte II](https://github.com/antlisufg/ls2017/wiki/tecnologiasThoughtworks)
+
+
+* Atividade supervisionada 27/09/2017
+     - [Analise Estática II](https://github.com/antlisufg/ls2017/wiki/analise-estatica2)
      
 ---     
 
