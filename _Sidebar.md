@@ -1,4 +1,4 @@
-![Imagens](https://github.com/antlisufg/ls2017/blob/master/Docs/logo.png)
+![Imagens](https://github.com/matheuspiment/integracao2017/blob/master/docs/logo.png)
 
 ---
 
