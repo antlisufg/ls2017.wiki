@@ -32,6 +32,9 @@
 
 * Atividade supervisionada 27/09/2017
      - [Analise Estática II](https://github.com/antlisufg/ls2017/wiki/analise-estatica2)
+
+* Atividade supervisionada 04/10/2017
+     - [SonarCloud](https://github.com/antlisufg/ls2017/wiki/sonar-cloud)
      
 ---     
 
