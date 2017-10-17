@@ -35,6 +35,9 @@
 
 * Atividade supervisionada 04/10/2017
      - [SonarCloud](https://github.com/antlisufg/ls2017/wiki/sonar-cloud)
+
+* Atividade supervisionada 11/10/2017
+     - [JArchitect](https://github.com/antlisufg/ls2017/wiki/arquitetura)
      
 ---     
 
@@ -64,5 +67,8 @@
 
 * Aula 10: 04/10/2017
      - [Javancss](https://github.com/antlisufg/ls2017/tree/master/javancss)
+
+* Aula 11: 11/10/2017
+     - [JArchitect](https://github.com/antlisufg/ls2017/wiki/arquitetura)
 
 
