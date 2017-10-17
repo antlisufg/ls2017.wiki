@@ -1,4 +1,4 @@
-# Bem-vindo a wiki do projeto ls2017!
+# Bem-vindo a wiki da disciplina Leitura de Software!
 
 Esta wiki tem como finalidade disponibilizar as atividades realizadas em sala de aula e supervisionadas da disciplina Leitura de Software.
 
