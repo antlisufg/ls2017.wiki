@@ -22,3 +22,15 @@
 * etc.
 
 ## Uso da Ferramenta
+
+![imagens](https://github.com/antlisufg/ls2017/blob/master/docs/analise-estatica-01.PNG)
+---
+![imagens](https://github.com/antlisufg/ls2017/blob/master/docs/analise-estatica-02.PNG)
+---
+![imagens](https://github.com/antlisufg/ls2017/blob/master/docs/analise-estatica-03.PNG)
+---
+![imagens](https://github.com/antlisufg/ls2017/blob/master/docs/analise-estatica-04.PNG)
+
+>Para acessar os arquivos html [clique aqui](https://github.com/antlisufg/ls2017/blob/master/docs/QueryResult.htm)
+
+>Repositório usado na analise https://github.com/antlisufg/java-codes 
