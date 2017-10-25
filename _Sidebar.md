@@ -38,6 +38,9 @@
 
 * Atividade supervisionada 11/10/2017
      - [JArchitect](https://github.com/antlisufg/ls2017/wiki/arquitetura)
+
+* Atividade supervisionada 18/10/2017
+     - [VisualVM](https://github.com/antlisufg/ls2017/wiki/visualvm)
      
 ---     
 
@@ -70,5 +73,9 @@
 
 * Aula 11: 11/10/2017
      - [JArchitect](https://github.com/antlisufg/ls2017/wiki/arquitetura)
+
+
+* Aula 12: 18/10/2017
+     - [VisualVM](https://github.com/antlisufg/ls2017/wiki/visualvm)
 
 
