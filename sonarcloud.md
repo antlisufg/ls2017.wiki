@@ -5,7 +5,10 @@
 Esse projeto cujo link foi fornecido possui quantas linhas de código? 
 > 65.729
 
-Quantos “bugs” conhecidos? Há “code smells”? 
+Quantos “bugs” conhecidos? 
+> 0
+
+Há “code smells”? 
 > 184
 
 Quantos testes fazem parte do projeto? 
