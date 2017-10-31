@@ -41,6 +41,9 @@
 
 * Atividade supervisionada 18/10/2017
      - [VisualVM](https://github.com/antlisufg/ls2017/wiki/visualvm)
+
+* Atividade supervisionada 25/10/2017
+     - [SonarCloud](https://github.com/antlisufg/ls2017/wiki/sonarcloud)
      
 ---     
 
@@ -77,5 +80,8 @@
 
 * Aula 12: 18/10/2017
      - [VisualVM](https://github.com/antlisufg/ls2017/wiki/visualvm)
+
+* Aula 13: 25/10/2017
+     - [SonarCloud](https://github.com/antlisufg/ls2017/wiki/sonarcloud)
 
 
