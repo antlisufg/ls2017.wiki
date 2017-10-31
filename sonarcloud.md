@@ -22,4 +22,4 @@ Localize alguma duplicidade e verifique o que poderia ser feito para eliminar es
 
 
 Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?
-> BytecodeCFGBuilder.java -> localizada em: src/main/java/org/sonar/java/bytecode/cfg/BytecodeCFGBuilder.java 
+> BaseTreeVisitor.java -> localizada em: src/main/java/org/sonar/plugins/java/api/tree/BaseTreeVisitor.java 99.5% de cobertura
