@@ -19,7 +19,7 @@
 
 Localize alguma duplicidade e verifique o que poderia ser feito para eliminar essa duplicidade. 
 > public class ArtifactIdNamingConventionCheck extends AbstractNamingConvention  e a classe  public class GroupIdNamingConventionCheck extends AbstractNamingConvention
-> Possui duplicidade em bloco que são herdados e sobre-escritos, para este caso pode-se usar a interfaces do java realizando as "assintauras dos metódos" para realizar a implantação.
+> Possui duplicidade em bloco que são herdados e sobre-escritos, para este caso pode-se usar a interfaces do java realizando as "assintauras dos metódos" para realizar a implantação que o usa.
 
 **Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?**
 > BaseTreeVisitor.java -> localizada em: src/main/java/org/sonar/plugins/java/api/tree/BaseTreeVisitor.java -> 99.5% de cobertura
