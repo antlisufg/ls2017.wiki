@@ -44,6 +44,9 @@
 
 * Atividade supervisionada 25/10/2017
      - [SonarCloud](https://github.com/antlisufg/ls2017/wiki/sonarcloud)
+
+* Atividade supervisionada 01/11/2017
+     - [SoftVis3d](https://github.com/antlisufg/ls2017/wiki/softvis3d)
      
 ---     
 
@@ -84,4 +87,6 @@
 * Aula 13: 25/10/2017
      - [SonarCloud](https://github.com/antlisufg/ls2017/wiki/sonarcloud)
 
+* Aula 14: 01/11/2017
+     - [SoftVis3d](https://github.com/antlisufg/ls2017/wiki/softvis3d)
 
