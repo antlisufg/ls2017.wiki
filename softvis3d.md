@@ -27,3 +27,8 @@ Elas podem ser observadas com mais detalhes quando selecionamos um "prédio", "r
 A ferramenta apresenta-se muito util para apresentação de resultados, utilizando-se de metafora para demostração das metricas pode ser muito util para apresentação de resultado no metodos ageis que prega a comunicação para o cliente em especial para o XP que adota a metafora, o mesmo facilita o entendimento atraves de graficos 3D que representa cidades permite a movimentação do mesmo que facilita a visualização desta forma o software algo tão abstrado pode por um instante dá a impressão de vida permitido a visualização/observação de seus resultados de forma interativa metricas como, número de contribuintes, linhas de código , complexidade, cobertura de testes e outros de maneira geral no código, sendo a "cidade" podendo ser vista de duas formas "District" e "Evostreet".
 
 
+[Exemplo 8](http://softvis3d.com/sonar/project/extension/softvis3d/overview_page?id=angular)
+
+
+
+
