@@ -90,3 +90,6 @@
 * Aula 14: 01/11/2017
      - [SoftVis3d](https://github.com/antlisufg/ls2017/wiki/softvis3d)
 
+* Aula 15: 08/11/2017
+     - [Readme](https://github.com/antlisufg/ls2017/blob/master/README.md)
+
